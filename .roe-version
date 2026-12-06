@@ -1,0 +1,3 @@
+roe_version=1.2.0
+Adds make nb, the opt-in pre-push hook, the proceed skill (ADR 009), and the ADR-shape, README-link and requirements-export rules
+date=2026-12-06
